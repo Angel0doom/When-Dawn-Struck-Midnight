@@ -17,10 +17,8 @@ shoot: {
 }
 shootType: {
   bulletType: basicBulletType
-  lifetime: 90
+  lifetime: 30
   speed: 16
-  lifeScaleRandMax: 2
-  lifeScaleRandMin: 0.7
   pierce: true
   damage: 38
   drag: 0.007
