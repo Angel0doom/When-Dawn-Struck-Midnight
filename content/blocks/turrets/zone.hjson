@@ -21,8 +21,6 @@ shootType: {
   speed: 16
   lifeScaleRandMax: 2
   lifeScaleRandMin: 0.7
-  velocityScaleRndMin: 0.7
-  velocityScaleRndMax: 2
   pierce: true
   damage: 38
   drag: 0.007
@@ -30,8 +28,8 @@ shootType: {
   trailWidth: 2
   circleShooter: true
   circleShooterRadius: 120
-  circleShooterRadiusSmooth: 70
-  circleShooterRotateSpeed: 1.3
+  circleShooterRadiusSmooth: -20
+  circleShooterRotateSpeed: 2
 }
 requirements: [
   beryllium/1
