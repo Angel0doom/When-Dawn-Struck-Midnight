@@ -17,11 +17,11 @@ shoot: {
 }
 shootType: {
   bulletType: basicBulletType
-  lifetime: 30
+  lifetime: 45
   speed: 16
   pierce: true
-  damage: 38
-  drag: 0.007
+  damage: 60
+  buildingDamageMultiplier: 0.25
   trailLength: 5
   trailWidth: 2
   circleShooter: true
