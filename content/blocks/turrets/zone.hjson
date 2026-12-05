@@ -7,6 +7,7 @@ size: 5
 shootSound: none
 inaccuracy: 360
 category: turret
+shootY: 0
 consumes: {
   power: 10
 }
@@ -15,20 +16,22 @@ shoot: {
   shootDelay: 0
 }
 shootType: {
-    bulletType: basicBulletType
-    lifetime: 90
-    speed: 16
-    lifeScaleRandMax: 2
-    lifeScaleRandMin: 0.7
-    velocityScaleRndMin: 0.7
-    velocityScaleRndMax: 2
-    pierce: true
-    damage: 38
-    drag: 0.007
-    trailLength: 5
-    trailWidth: 2
-    circleShooter: true
-    circleShooterRadius: 120
+  bulletType: basicBulletType
+  lifetime: 90
+  speed: 16
+  lifeScaleRandMax: 2
+  lifeScaleRandMin: 0.7
+  velocityScaleRndMin: 0.7
+  velocityScaleRndMax: 2
+  pierce: true
+  damage: 38
+  drag: 0.007
+  trailLength: 5
+  trailWidth: 2
+  circleShooter: true
+  circleShooterRadius: 120
+  circleShooterRadiusSmooth: 0
+  circleShooterRotateSpeed: 1
 }
 requirements: [
   beryllium/1
