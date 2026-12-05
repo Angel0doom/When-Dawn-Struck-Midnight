@@ -1,15 +1,34 @@
 reload: 5
 range: 160
 type: powerTurret
-size: 4
+rotateSpeed: 0
+shootCone: 360
+size: 5
 shootSound: none
-inaccuracy: 0
+inaccuracy: 360
 category: turret
 consumes: {
   power: 10
 }
+shoot: {
+  shots: 5
+  shootDelay: 0
+}
 shootType: {
-    spawnUnit: zone-dart-shooter
+    bulletType: basicBulletType
+    lifetime: 90
+    speed: 16
+    lifeScaleRandMax: 2
+    lifeScaleRandMin: 0.7
+    velocityScaleRndMin: 0.7
+    velocityScaleRndMax: 2
+    pierce: true
+    damage: 38
+    drag: 0.007
+    trailLength: 5
+    trailWidth: 2
+    circleShooter: true
+    circleShooterRadius: 120
 }
 requirements: [
   beryllium/1
