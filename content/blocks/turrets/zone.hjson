@@ -30,8 +30,8 @@ shootType: {
   trailWidth: 2
   circleShooter: true
   circleShooterRadius: 120
-  circleShooterRadiusSmooth: 0
-  circleShooterRotateSpeed: 1
+  circleShooterRadiusSmooth: 70
+  circleShooterRotateSpeed: 1.3
 }
 requirements: [
   beryllium/1
