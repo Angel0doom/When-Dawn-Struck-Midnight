@@ -29,7 +29,7 @@ shootType: {
   circleShooter: true
   circleShooterRadius: 120
   circleShooterRadiusSmooth: -20
-  circleShooterRotateSpeed: 1.4
+  circleShooterRotateSpeed: 1.3
 }
 requirements: [
   beryllium/1
