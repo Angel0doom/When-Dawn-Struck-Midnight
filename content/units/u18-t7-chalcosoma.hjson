@@ -113,7 +113,7 @@ weapons: [
     }
   }
   {
-    type: pointDefenseBulletWeapon
+    type: pointDefenseWeapon
     reload: 50
     range: 100
     rotate: true
