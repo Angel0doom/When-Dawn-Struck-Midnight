@@ -28,8 +28,11 @@ health: 34300
 weapons: [
   {
     reload: 100
-    shootCone: 360
+    shootCone: 10
+    rotateLimit: 15
+    alternate: false
     mirror: true
+    baseRotation: -3
     x: 14
     y: 9
     bullet: {
@@ -107,6 +110,25 @@ weapons: [
           }
         }
       }
+    }
+  }
+  {
+    type: pointDefenseBulletWeapon
+    reload: 50
+    range: 100
+    rotate: true
+    rotateLimit: 15
+    baseRotation: 10
+    top: false
+    controllable: false
+    autoTarget: true
+    shootCone: 0
+    x: 80
+    y: 70
+    shoot: {
+      bulletType: interceptorBulletType
+      maxRange: 100
+      damage: 22
     }
   }
 ]
